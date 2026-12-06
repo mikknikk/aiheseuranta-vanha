@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "run": {
+    "schema_version": "2.0.0",
+    "task_class": "tracking",
+    "run_id": "20261206-210055-p0200-muumit-news-report",
+    "task_request": {
+      "schema_version": "2.0.0",
+      "repository": "instance",
+      "path": "data/producer/tehtava.json",
+      "revision": "0000000000000000000000000000000000000000"
+    },
+    "software_revision": "fb03fd407b414f297c8269ec7f65b1dff211d000",
+    "instance_revision": "ca8f7f038a0c91191600e91b499084465fe07d52",
+    "issued_at": "2026-12-06T21:00:55+02:00",
+    "deadline_at": "2026-12-07T21:00:55+02:00",
+    "trigger": {
+      "mode": "scheduled",
+      "schedule": "tracking:muumit:1-day",
+      "scheduled_at": "2026-12-06T00:00:00+02:00",
+      "observed_at": "2026-12-06T21:00:55+02:00"
+    },
+    "task_lifecycle": "pending",
+    "receiver_status": "pending",
+    "producer_status": "not_started",
+    "deliveries": [],
+    "validation": {
+      "status": "not_run",
+      "checks": [],
+      "errors": []
+    },
+    "artifacts": [],
+    "approval": [],
+    "changes": [],
+    "publications": [],
+    "task_ref": {
+      "tracking_id": "651a2371-13db-4e4b-a27f-5ad5224c0920",
+      "topic_id": "muumit",
+      "task_type": "news-report"
+    },
+    "last_event_sequence": 2,
+    "created_at": "2026-12-06T21:00:55+02:00",
+    "updated_at": "2026-12-06T21:00:55+02:00"
+  },
+  "events": [
+    {
+      "event_id": "7a7a8b18-4823-4ba8-b245-ffd97d6ae793",
+      "run_id": "20261206-210055-p0200-muumit-news-report",
+      "sequence": 1,
+      "event_type": "task_created",
+      "occurred_at": "2026-12-06T21:00:55+02:00",
+      "actor": {
+        "type": "system"
+      },
+      "references": {},
+      "details": {
+        "summary": "Tehtäväpyyntö muodostettiin yhteisestä jonosta."
+      }
+    },
+    {
+      "event_id": "d00af78d-3dad-4609-b630-8795f9b711c7",
+      "run_id": "20261206-210055-p0200-muumit-news-report",
+      "sequence": 2,
+      "event_type": "task_issued",
+      "occurred_at": "2026-12-06T21:00:55+02:00",
+      "actor": {
+        "type": "system"
+      },
+      "references": {},
+      "details": {
+        "summary": "Tehtäväpyyntö asetettiin raportintuottajan noudettavaksi."
+      }
+    }
+  ],
+  "task_sha256": "a53ed9f2e072bff2b3e1b170c13084906a7d7a2d425b0ae782b54655ba5dc669"
+}
