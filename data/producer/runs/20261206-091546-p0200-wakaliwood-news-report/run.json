@@ -19,13 +19,38 @@
     "observed_at": "2026-12-06T09:15:46+02:00"
   },
   "task_lifecycle": "pending",
-  "receiver_status": "pending",
+  "receiver_status": "rejected",
   "producer_status": "not_started",
-  "deliveries": [],
+  "deliveries": [
+    {
+      "delivery_id": "3f24f50f-601a-44eb-9ac5-4ff37cc7519e",
+      "path": "deliveries/20261206-091546-p0200-wakaliwood-news-report/3f24f50f-601a-44eb-9ac5-4ff37cc7519e/delivery.json",
+      "revision": "d957b15c7873cd33df6f71fe7620eb1c3b3b50ef",
+      "received_at": "2026-12-06T08:16:03+00:00",
+      "status": "rejected",
+      "validation_status": "failed"
+    }
+  ],
   "validation": {
-    "status": "not_run",
-    "checks": [],
-    "errors": []
+    "status": "failed",
+    "checks": [
+      {
+        "check_id": "delivery-schema-and-task",
+        "status": "failed"
+      },
+      {
+        "check_id": "artifact-integrity-and-security",
+        "status": "passed"
+      }
+    ],
+    "errors": [
+      {
+        "type": "delivery_validation",
+        "message": "delivery | <juuri> | oneOf | aineisto ei vastaa täsmälleen yhtä sallittua vaihtoehtoa: {'schema_version': '2.3.0', 'task_class': 'tracking', 'run_id': '20261206-091546-p0200-wakaliwood-news-report', 'delivery_id': '3f24f50f-601a-44eb-9ac5-4ff37cc7519e', 'software_revision': 'ba303c75de01a0f8a09e4dc9f4ddba4452eea527', 'producer': {'id': 'aiheseurain-general-producer', 'model': 'GPT-6', 'provider': 'OpenAI'}, 'result': {'started_at': '2026-12-06T10:13:00+02:00', 'completed_at': '2026-12-06T10:20:00+02:00', 'summary': 'Wakaliwoodin aiemmasta raportista puuttunut uutinen William Kakulen, Who Killed Captain Alex? -elokuvan Captain Alex -näyttelijän, kuolemasta. Kuolema ilmoitettiin 8.11.2026 ja sitä käsiteltiin ugandalaisissa medioissa 9.–10.11.; raporttiin sisällytettiin tapahtuma, koska sitä ei ollut aiemmin raportoitu.', 'limitations': ['Nile Postin artikkelisivu ei avautunut suoraan; sen hakutuloskatkelmaa käytettiin toissijaisena vahvistuksena. New Visionin artikkeli avautui ja sisälsi Nabwanan lausunnon.', 'Haku ei takaa kaikkien kielten tai paikallisten kanavien kattavuutta. Raportointijaksolta 5.12.2026 klo 20.07 alkaen ei löytynyt muuta uutta, aiemmin raportoimatonta olennaista uutista.'], 'uncertainties': ['William Kakulen tarkkaa kuolinpäivää ja virallista kuolinsyytä ei vahvistettu käytetyissä lähteissä. New Vision välitti Nabwanan kertomuksen rintakivuista ja aiemmista verenpaineongelmista, mutta niitä ei esitetä vahvistettuna lääketieteellisenä syynä.']}, 'artifacts': [{'artifact_id': 'wakaliwood-news-item', 'artifact_type': 'rss_item', 'media_type': 'application/xml', 'repository': 'instance', 'path': 'deliveries/3f24f50f-601a-44eb-9ac5-4ff37cc7519e/artifacts/item.xml', 'sha256': 'cf25df11e4b1c92e906389ceadc1eb64b07b664cadd2f3616d6e1edde5de6017', 'size_bytes': 2745, 'title': 'Wakaliwood – William Kakulen kuolema', 'description': 'Yksi RSS item-elementti Wakaliwoodin uutisseurantaan.', 'created_at': '2026-12-06T10:20:00+02:00'}], 'publication_requests': [{'publication_request_id': '87e31d4f-dab9-4f09-bad6-c23b08e2d154', 'target_id': 'wakaliwood-rss', 'artifact_ids': ['wakaliwood-news-item'], 'publication_id': '55a2da46-bf53-47de-8026-6687987576ff'}], 'quality_checks': [{'check_id': 'task-scope', 'status': 'passed', 'details': 'Raportti käsittelee Wakaliwoodiin liittyvää merkittävää uutista, on suomeksi ja erottaa tapahtuma-ajan raportointijaksosta.'}, {'check_id': 'prior-report-deduplication', 'status': 'passed', 'details': 'Aiemman raportin havainnot tarkistettiin; William Kakulen kuolemaa ei ollut aiemmassa Wakaliwood-raportissa.'}, {'check_id': 'source-traceability', 'status': 'passed', 'details': 'Havainnolla on linkit kahteen ugandalaiseen uutislähteeseen. New Visionin artikkeli avattiin; Nile Postin hakutuloskatkelma oli luettavissa, mutta artikkelisivu ei avautunut.'}, {'check_id': 'period-boundary', 'status': 'passed', 'details': 'Tehtävän period.from säilytettiin. Aiempi tapahtuma erotettiin varsinaisesta raportointijaksosta ja perusteltiin aiemmin raportoimattomaksi.'}, {'check_id': 'rss-item-xml', 'status': 'passed', 'details': 'Artefakti on yksi item-elementti; content:encoded sisältää HTML-sisällön.'}, {'check_id': 'rss-item-no-link', 'status': 'passed', 'details': 'RSS-itemissä ei ole link-elementtiä; lähteet ovat content:encoded-sisällössä.'}, {'check_id': 'publication-reference', 'status': 'passed', 'details': 'Julkaisupyyntö viittaa toimituksen olemassa olevaan RSS-item-artefaktiin ja käyttää uutta UUIDv4-publication_id:tä.'}], 'task_ref': {'tracking_id': '3c15cc61-7ba3-42f0-a332-1712f93aad8f', 'topic_id': 'wakaliwood', 'task_type': 'news-report'}, 'class_result': {'result_status': 'success', 'period': {'from': '2026-12-05T20:07:00+02:00', 'to': '2026-12-06T10:20:00+02:00'}, 'source_checks': [{'check_attempt_id': 'f3140250-ac6f-4322-9d2d-ef545c83f54c', 'source_id': 'new-vision', 'channel_id': 'news', 'run_id': '20261206-091546-p0200-wakaliwood-news-report', 'attempted_at': '2026-12-06T10:13:00+02:00',"
+      }
+    ],
+    "warnings": [],
+    "notes": []
   },
   "artifacts": [],
   "approval": [],
@@ -36,7 +61,7 @@
     "topic_id": "wakaliwood",
     "task_type": "news-report"
   },
-  "last_event_sequence": 2,
+  "last_event_sequence": 6,
   "created_at": "2026-12-06T09:15:46+02:00",
-  "updated_at": "2026-12-06T09:15:46+02:00"
+  "updated_at": "2026-12-06T08:16:03+00:00"
 }
