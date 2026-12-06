@@ -1,0 +1,84 @@
+{
+  "schema_version": "2.0.0",
+  "topic_id": "shakkidraamat",
+  "tracking_id": "7c2d4a91-6e38-4b75-9a21-5f8c3d0e7b64",
+  "task_type": "news-report",
+  "enabled": true,
+  "profiles": [
+    "shakkidraamat-global-news"
+  ],
+  "interval": {
+    "value": 1,
+    "unit": "day"
+  },
+  "settings": {
+    "search_terms": [
+      "chess drama",
+      "chess controversy",
+      "chess scandal",
+      "chess dispute",
+      "chess controversy news",
+      "chess world dispute",
+      "chess federation controversy",
+      "FIDE controversy",
+      "FIDE dispute",
+      "FIDE governance",
+      "Magnus Carlsen controversy",
+      "Magnus Carlsen FIDE",
+      "Jeansgate",
+      "Kramnik chess statements",
+      "Vladimir Kramnik controversy",
+      "Hans Niemann controversy",
+      "Hans Niemann chess",
+      "chess cheating allegations",
+      "chess streamer controversy",
+      "chess content creator controversy",
+      "chess influencer statements",
+      "chess grandmaster dispute",
+      "top level chess match controversy",
+      "chess tournament controversy",
+      "chess player statements",
+      "chess social media dispute",
+      "шахматы скандал",
+      "controversia ajedrez",
+      "polémica ajedrez",
+      "scandale échecs",
+      "controverse échecs",
+      "Schach Skandal",
+      "controversia scacchi",
+      "チェス スキャンダル",
+      "チェス 論争"
+    ],
+    "date_scope": "Tarkastele normaalisti edellisen hyväksytyn raportin päättymisen jälkeistä uutta uutisointia. Sisällytä myös vanhempi tapahtuma, jos sitä ei ole aiemmin raportoitu tai siihen liittyy olennainen uusi tieto tai korjaus. Erota tapahtuman ajankohta uuden tiedon julkaisu- tai havaintoajasta.",
+    "source_discovery": {
+      "mode": "use_unregistered"
+    },
+    "source_registry_addition": {
+      "mode": "disabled"
+    }
+  },
+  "source_registry": {
+    "repository": "instance",
+    "path": "data/sources/registry.json"
+  },
+  "source_selection": {
+    "mode": "inherit",
+    "entries": []
+  },
+  "instruction": "docs/topics/shakkidraamat.md",
+  "initial_due_at": "2026-12-01T00:00:00+02:00",
+  "publication_targets": [
+    {
+      "id": "shakkidraamat-rss",
+      "format": "rss",
+      "enabled": true,
+      "settings": {
+        "topic_id": "shakkidraamat",
+        "task_type_id": "news-report",
+        "title": "Shakkidraamat – uutiset",
+        "description": "Shakkimaailman kiistat, kohut, julkiset lausunnot ja huipputason otteluihin liittyvät draamat. Koosteet suomeksi.",
+        "language": "fi"
+      }
+    }
+  ]
+}
