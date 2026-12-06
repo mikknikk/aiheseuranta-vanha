@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.3.0",
+  "task_class": "tracking",
+  "run_id": "20261206-091546-p0200-wakaliwood-news-report",
+  "delivery_id": "d7b6e4a1-4c8f-4e31-9a7d-2f0b6c5e8a91",
+  "software_revision": "ba303c75de01a0f8a09e4dc9f4ddba4452eea527",
+  "producer": {
+    "id": "aiheseurain-general-producer",
+    "model": "GPT-6",
+    "provider": "OpenAI"
+  },
+  "result": {
+    "started_at": "2026-12-06T20:10:00+02:00",
+    "completed_at": "2026-12-06T20:20:00+02:00",
+    "summary": "Wakaliwoodin aiemmasta raportista puuttunut uutinen William Kakulen kuolemasta täydennetään New Visionin tiedoilla: näyttelijä haudattiin Kavumbaan, ja hän esiintyi myös useissa muissa paikallisissa tuotannoissa.",
+    "limitations": [
+      "Raportointijaksolta 5.12.2026 klo 20.07 alkaen ei löytynyt muuta uutta, aiemmin raportoimatonta olennaista Wakaliwood-uutista. Hakukattavuus ei voi taata kaikkia kieliä tai paikallisia kanavia."
+    ],
+    "uncertainties": [
+      "New Vision välittää Isaac Nabwanan kertomuksen rintakivuista ja aiemmista verenpaineongelmista, mutta käytettävissä olevat lähteet eivät vahvista virallista kuolinsyytä."
+    ]
+  },
+  "artifacts": [
+    {
+      "artifact_id": "wakaliwood-news-item",
+      "artifact_type": "rss_item",
+      "media_type": "application/xml",
+      "repository": "instance",
+      "path": "deliveries/d7b6e4a1-4c8f-4e31-9a7d-2f0b6c5e8a91/artifacts/item.xml",
+      "sha256": "d711adb0887827718482d23c46bd18eaec8327a115b489f7319d31722cdaa97e",
+      "size_bytes": 2640,
+      "title": "Wakaliwood – William Kakulen kuolema ja hautajaiset",
+      "description": "Yksi RSS item-elementti Wakaliwoodin uutisseurantaan.",
+      "created_at": "2026-12-06T20:20:00+02:00"
+    }
+  ],
+  "publication_requests": [
+    {
+      "publication_request_id": "c2e6a8f1-5d73-4b90-9a42-1f6c8d3e5b70",
+      "target_id": "wakaliwood-rss",
+      "artifact_ids": [
+        "wakaliwood-news-item"
+      ],
+      "publication_id": "a3d8f6c2-7b41-4d90-8e25-6c1f9a0b7d34"
+    }
+  ],
+  "quality_checks": [
+    {
+      "check_id": "task-scope",
+      "status": "passed"
+    },
+    {
+      "check_id": "prior-report-deduplication",
+      "status": "passed",
+      "details": "Aiemman hyväksytyn RSS-raportin sisältö tarkistettiin; William Kakulen kuolemaa ei ollut siinä raportoitu."
+    },
+    {
+      "check_id": "source-traceability",
+      "status": "passed",
+      "details": "Havainto perustuu avattuun New Visionin artikkeliin ja Nile Postin hakutuloksesta luettavaan erilliseen uutisartikkeliin."
+    },
+    {
+      "check_id": "period-boundary",
+      "status": "passed",
+      "details": "Vanhempi tapahtuma erotettiin varsinaisesta raportointijaksosta ja sisällytettiin, koska sitä ei ollut aiemmin hyväksytyssä raportissa."
+    },
+    {
+      "check_id": "rss-item-xml",
+      "status": "passed"
+    },
+    {
+      "check_id": "rss-item-no-link",
+      "status": "passed"
+    },
+    {
+      "check_id": "publication-reference",
+      "status": "passed"
+    }
+  ],
+  "task_ref": {
+    "tracking_id": "3c15cc61-7ba3-42f0-a332-1712f93aad8f",
+    "topic_id": "wakaliwood",
+    "task_type": "news-report"
+  },
+  "class_result": {
+    "result_status": "success",
+    "period": {
+      "from": "2026-12-05T20:07:00+02:00",
+      "to": "2026-12-06T20:20:00+02:00"
+    },
+    "source_checks": [
+      {
+        "check_attempt_id": "f4a8c2d1-6e93-4b70-8d15-2c9f6a3e1b84",
+        "source_id": "new-vision",
+        "channel_id": "news",
+        "run_id": "20261206-091546-p0200-wakaliwood-news-report",
+        "attempted_at": "2026-12-06T20:18:00+02:00",
+        "requested_url": "https://www.newvision.co.ug/category/entertainment/who-killed-captain-alex-actor-william-kakule-NV_243908_112026",
+        "open_result": "opened",
+        "readability": "readable"
+      },
+      {
+        "check_attempt_id": "e5b7c1d9-3a62-4f80-9b14-7c2d6e8f0a31",
+        "source_id": "nile-post",
+        "channel_id": "news",
+        "run_id": "20261206-091546-p0200-wakaliwood-news-report",
+        "attempted_at": "2026-12-06T20:18:00+02:00",
+        "requested_url": "https://nilepost.co.ug/entertainment/385741/wakaliwood-star-of-who-killed-captain-alex-dies",
+        "open_result": "failed",
+        "readability": "search_excerpt"
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "william-kakule-captain-alex-death-2026",
+        "title": "Captain Alex -näyttelijä William Kakule on kuollut",
+        "summary": "Wakaliwoodin perustaja Isaac G. G. Nabwana ilmoitti William Kakulen kuolemasta 8.11.2026. Kakule tunnettiin Captain Alexin roolista vuoden 2010 Who Killed Captain Alex? -elokuvassa. New Visionin 10.11. julkaisemassa artikkelissa kerrotaan, että Kakule haudattiin Kavumbaan Wakison alueelle; siinä mainitaan myös hänen esiintymisensä elokuvissa Bad Black, Ekisadaaka Baana ja Omugenyi Mubulamu. Nabwanan kertomus rintakivuista ja aiemmista verenpaineongelmista ei vahvista lääketieteellistä kuolinsyytä.",
+        "observed_at": "2026-12-06T20:18:00+02:00",
+        "category": "personnel",
+        "importance": "high",
+        "sources": [
+          {
+            "source_id": "new-vision",
+            "channel_id": "news",
+            "url": "https://www.newvision.co.ug/category/entertainment/who-killed-captain-alex-actor-william-kakule-NV_243908_112026",
+            "accessed_at": "2026-12-06T20:18:00+02:00"
+          }
+        ],
+        "language": "en"
+      }
+    ]
+  }
+}
