@@ -2,11 +2,11 @@
   "schema_version": "1.0.0",
   "candidate_id": "7c2d4a91-6e38-4b75-9a21-5f8c3d0e7b64",
   "task_class": "tracking",
-  "due_at": "2026-12-06T00:00:00+02:00",
+  "due_at": "2026-12-07T00:00:00+02:00",
   "eligible": true,
   "payload": {
     "topic_id": "shakkidraamat",
     "task_type": "news-report",
-    "scheduled_due_at": "2026-12-06T00:00:00+02:00"
+    "scheduled_due_at": "2026-12-07T00:00:00+02:00"
   }
 }
