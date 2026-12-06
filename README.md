@@ -36,6 +36,18 @@ Wakaliwood-seuranta on aktivoitu V2-mallissa samoilla perusasetuksilla kuin Muum
 
 Aihekohtainen määritys on `config/topics/wakaliwood.json`, profiili `config/profiles/wakaliwood-global-news.json` ja tehtävätyyppi `news-report`. RSS-syöte julkaistaan osoitteeseen `https://mikknikk.github.io/aiheseuranta/feeds/wakaliwood/news-report.xml`. Seuranta kattaa Wakaliwoodin, Wakaligan elokuvayhteisön ja ugandalaisen toimintaelokuvakulttuurin. Lähdehaku saa käyttää myös lähderekisterin ulkopuolisia lähteitä kyseisessä ajossa; pysyvät lähderekisterimuutokset eivät ole käytössä ennen erillisen hyväksyntäketjun valmistumista (#334).
 
+## Shakkidraamat-seuranta
+
+Shakkidraamat-seuranta on aktivoitu V2-mallissa päivittäisenä uutisraportointina:
+
+- maailmanlaajuinen seuranta, kaikki kielet;
+- raportointijakson ensimmäinen alku 1.12.2026, ei ennalta määrättyä päättymispäivää;
+- raportointiväli yksi päivä;
+- raportit suomeksi;
+- RSS-julkaisukohde on määritetty.
+
+Aihekohtainen määritys on `config/topics/shakkidraamat.json`, profiili `config/profiles/shakkidraamat-global-news.json` ja tehtävätyyppi `news-report`. RSS-syöte julkaistaan osoitteeseen `https://mikknikk.github.io/aiheseuranta/feeds/shakkidraamat/news-report.xml`. Seuranta kattaa shakkimaailman kiistat, kohut, pelaajien ja organisaatioiden väliset ristiriidat, striimaajien ja muiden alan julkisuuden henkilöiden lausunnot sekä huipputason otteluihin liittyvät draamat. Shakkiaiheiset TV-sarjat ja muu fiktio eivät kuulu aiheeseen. Lähdehaku saa käyttää myös lähderekisterin ulkopuolisia lähteitä kyseisessä ajossa; pysyvät lähderekisterimuutokset eivät ole käytössä ennen erillisen hyväksyntäketjun valmistumista (#334).
+
 ## Repositorion vastuuraja
 
 - **Tämä repositorio** sisältää vain instanssikohtaiset määritykset ja tiedot.
