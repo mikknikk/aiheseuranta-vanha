@@ -63,15 +63,28 @@
   ],
   "approval": [],
   "changes": [],
-  "publications": [],
+  "publications": [
+    {
+      "publication_id": "a3d8f6c2-7b41-4d90-8e25-6c1f9a0b7d34",
+      "publication_request_id": "c2e6a8f1-5d73-4b90-9a42-1f6c8d3e5b70",
+      "delivery_id": "d7b6e4a1-4c8f-4e31-9a7d-2f0b6c5e8a91",
+      "target_id": "wakaliwood-rss",
+      "artifact_ids": [
+        "wakaliwood-news-item"
+      ],
+      "status": "pending",
+      "published_path": "feeds/wakaliwood/news-report.xml",
+      "verification_status": "not_run"
+    }
+  ],
   "task_ref": {
     "tracking_id": "3c15cc61-7ba3-42f0-a332-1712f93aad8f",
     "topic_id": "wakaliwood",
     "task_type": "news-report"
   },
-  "last_event_sequence": 10,
+  "last_event_sequence": 12,
   "created_at": "2026-12-06T09:15:46+02:00",
-  "updated_at": "2026-12-06T18:31:32+00:00",
+  "updated_at": "2026-12-06T18:32:52+00:00",
   "accepted_delivery_id": "d7b6e4a1-4c8f-4e31-9a7d-2f0b6c5e8a91",
   "outcome": "success",
   "completed_at": "2026-12-06T20:20:00+02:00"
