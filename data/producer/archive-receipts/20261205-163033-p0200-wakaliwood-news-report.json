@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "20261205-163033-p0200-wakaliwood-news-report",
+  "archive_revision": "58a4de6c31175cb1d1b0db6e547b803b7935e04d",
+  "archive_record_path": "run-archives/20261205-163033-p0200-wakaliwood-news-report/archive.json",
+  "archive_record_sha256": "4cbd4a9f05b1a7b7b02fbed3c05a1d32f2f484fa406a81bb253f232e32482812",
+  "source": {
+    "task_snapshot": "33489faaf01a80f6576b209215588f4f01ce2bdb4ad7134db16171e6472a437c",
+    "run": "b83100a90f76be58ff2b6abd6ede7ce45b5fc5f8474026d5b0d6c99adf279f0b",
+    "events": "99d20b1daeb33f5e3811962614ba635462605f207394059b13eca66606bd8ee8"
+  },
+  "archive": {
+    "task_snapshot": {
+      "path": "tasks/20261205-163033-p0200-wakaliwood-news-report/task.json",
+      "sha256": "33489faaf01a80f6576b209215588f4f01ce2bdb4ad7134db16171e6472a437c"
+    },
+    "run": {
+      "path": "runs/20261205-163033-p0200-wakaliwood-news-report/run.json",
+      "sha256": "7ff04dc78959ba6479230376081e66cd1d3eb0b8514dc816bced4c3aa6502ca6"
+    },
+    "events": {
+      "path": "runs/20261205-163033-p0200-wakaliwood-news-report/events.jsonl",
+      "sha256": "83c21a68a147053cb77a716ac0963c214b01d4926ce455eb92757fe6c5194414"
+    }
+  },
+  "archived_at": "2026-12-06T07:03:15+00:00"
+}
