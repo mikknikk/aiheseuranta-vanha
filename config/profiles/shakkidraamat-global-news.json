@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "id": "shakkidraamat-global-news",
+  "task_type": "news-report",
+  "description": "Shakkimaailman kiistojen, kohujen, julkisten lausuntojen ja huipputason otteludraamojen maailmanlaajuinen uutisseuranta.",
+  "settings": {
+    "content_scope": "Seuraa shakkimaailman merkittäviä kiistoja, kohuja, ristiriitoja ja julkisia keskusteluja maailmanlaajuisesti ja kaikilla kielillä. Raportin kieli on suomi. Kattaa pelaajat, FIDEn ja muut liitot, turnausjärjestäjät, valmentajat, tuomarit, striimaajat, sisällöntuottajat ja muut shakkialan tunnetut henkilöt sekä huipputason otteluihin ja kilpailuihin liittyvät draamat."
+  },
+  "instruction": "docs/profiles/shakkidraamat-global-news.md"
+}
