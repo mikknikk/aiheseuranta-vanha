@@ -1,0 +1,152 @@
+{
+  "envelope_version": "1.0",
+  "delivery": {
+    "schema_version": "2.3.0",
+    "task_class": "tracking",
+    "run_id": "20261206-091546-p0200-wakaliwood-news-report",
+    "delivery_id": "9522af31-3891-4496-bc86-49a5789495c5",
+    "software_revision": "ba303c75de01a0f8a09e4dc9f4ddba4452eea527",
+    "producer": {
+      "id": "aiheseurain-general-producer",
+      "model": "GPT-6",
+      "provider": "OpenAI"
+    },
+    "result": {
+      "started_at": "2026-12-06T11:35:00+02:00",
+      "completed_at": "2026-12-06T11:37:00+02:00",
+      "summary": "Wakaliwoodin aiemmasta raportista puuttunut uutinen William Kakulen kuolemasta. Kuolema julkistettiin 8.11.2026 ja siitä uutisoitiin Ugandassa 9.–10.11.; tapahtuma sisällytettiin, koska sitä ei ollut aiemmin raportoitu. Varsinaiselta 5.–6.12. seurantajaksolta ei löytynyt muuta uutta olennaista uutista.",
+      "limitations": [
+        "Nile Postin artikkelisivu ei avautunut suoraan; sen hakutuloskatkelma oli luettavissa. New Visionin artikkeli avautui ja sisälsi Nabwanan lausunnon.",
+        "Haku ei takaa kaikkien kielten tai paikallisten kanavien kattavuutta."
+      ]
+    },
+    "artifacts": [
+      {
+        "artifact_id": "wakaliwood-news-item",
+        "artifact_type": "rss_item",
+        "media_type": "application/xml",
+        "repository": "instance",
+        "path": "deliveries/9522af31-3891-4496-bc86-49a5789495c5/artifacts/item.xml",
+        "sha256": "5cf5ad782d2a335f96d21741ab9d75f3e970d1999e506324d0a4f9d814b67fa7",
+        "size_bytes": 3075,
+        "title": "Wakaliwood – William Kakulen kuolema",
+        "description": "Yksi RSS item-elementti Wakaliwoodin uutisseurantaan.",
+        "created_at": "2026-12-06T11:37:00+02:00"
+      }
+    ],
+    "publication_requests": [
+      {
+        "publication_request_id": "c86ba6ff-ed02-43e6-8056-7fc194748f79",
+        "target_id": "wakaliwood-rss",
+        "artifact_ids": [
+          "wakaliwood-news-item"
+        ],
+        "publication_id": "10b0a7a5-4e05-4df4-8bba-e3de7188329c"
+      }
+    ],
+    "quality_checks": [
+      {
+        "check_id": "task-scope",
+        "status": "passed",
+        "details": "Raportti käsittelee Wakaliwoodiin liittyvää merkittävää uutista ja on suomeksi."
+      },
+      {
+        "check_id": "prior-report-deduplication",
+        "status": "passed",
+        "details": "Aiempi RSS-syöte tarkistettiin; William Kakulen kuolemaa ei ollut siinä raportoitu."
+      },
+      {
+        "check_id": "source-traceability",
+        "status": "passed",
+        "details": "Havainnolla on kaksi ugandalaista uutislähdettä. New Vision avattiin; Nile Postin hakutuloskatkelma oli luettavissa, mutta artikkelisivu ei avautunut."
+      },
+      {
+        "check_id": "period-boundary",
+        "status": "passed",
+        "details": "Tehtävän period.from säilytettiin. Marraskuussa tapahtunut aiemmin raportoimaton tapahtuma erotettiin varsinaisesta seurantajaksosta."
+      },
+      {
+        "check_id": "rss-item-xml",
+        "status": "passed",
+        "details": "Artefakti jäsentyi XML-muodossa ja sisältää yhden item-elementin."
+      },
+      {
+        "check_id": "rss-item-no-link",
+        "status": "passed",
+        "details": "RSS-itemissä ei ole link-elementtiä; lähteet ovat content:encoded-sisällössä."
+      },
+      {
+        "check_id": "publication-reference",
+        "status": "passed",
+        "details": "Julkaisupyyntö viittaa olemassa olevaan RSS-item-artefaktiin ja käyttää uutta UUIDv4-publication_id:tä."
+      }
+    ],
+    "task_ref": {
+      "tracking_id": "3c15cc61-7ba3-42f0-a332-1712f93aad8f",
+      "topic_id": "wakaliwood",
+      "task_type": "news-report"
+    },
+    "class_result": {
+      "result_status": "success",
+      "period": {
+        "from": "2026-12-05T20:07:00+02:00",
+        "to": "2026-12-06T11:37:00+02:00"
+      },
+      "source_checks": [
+        {
+          "check_attempt_id": "924cf81f-f44c-44ba-9c93-320b91e7d77a",
+          "source_id": "nile-post",
+          "channel_id": "news",
+          "run_id": "20261206-091546-p0200-wakaliwood-news-report",
+          "attempted_at": "2026-12-06T11:35:00+02:00",
+          "requested_url": "https://nilepost.co.ug/entertainment/385741/wakaliwood-star-of-who-killed-captain-alex-dies?amp=1",
+          "open_result": "failed",
+          "failure_reason": "unknown",
+          "readability": "search_excerpt"
+        },
+        {
+          "check_attempt_id": "40ec0802-c5dc-4583-a917-0fffa5e13635",
+          "source_id": "new-vision",
+          "channel_id": "news",
+          "run_id": "20261206-091546-p0200-wakaliwood-news-report",
+          "attempted_at": "2026-12-06T11:35:00+02:00",
+          "requested_url": "https://www.newvision.co.ug/category/entertainment/who-killed-captain-alex-actor-william-kakule-NV_243908_112026",
+          "open_result": "opened",
+          "readability": "readable"
+        }
+      ],
+      "observations": [
+        {
+          "observation_id": "wakaliwood-william-kakule-death",
+          "title": "‘Who Killed Captain Alex?’ -elokuvan näyttelijä William Kakule on kuollut",
+          "summary": "Wakaliwoodin perustaja Isaac G. G. Nabwana vahvisti New Visionille William Kakulen kuoleman. Kakule tunnettiin Captain Alexin roolista elokuvassa Who Killed Captain Alex? ja hän esiintyi myös muissa paikallisissa tuotannoissa. Wakaliwoodin suruviesti julkaistiin 8.11.2026; Nile Post uutisoi 9.11. ja New Vision 10.11.2026. Tarkkaa kuolinpäivää ja virallista kuolinsyytä ei vahvistettu käytetyissä lähteissä.",
+          "observed_at": "2026-12-06T11:35:00+02:00",
+          "category": "personnel",
+          "importance": "high",
+          "sources": [
+            {
+              "source_id": "nile-post",
+              "channel_id": "news",
+              "url": "https://nilepost.co.ug/entertainment/385741/wakaliwood-star-of-who-killed-captain-alex-dies?amp=1",
+              "accessed_at": "2026-12-06T11:35:00+02:00"
+            },
+            {
+              "source_id": "new-vision",
+              "channel_id": "news",
+              "url": "https://www.newvision.co.ug/category/entertainment/who-killed-captain-alex-actor-william-kakule-NV_243908_112026",
+              "accessed_at": "2026-12-06T11:35:00+02:00"
+            }
+          ],
+          "published_at": "2026-11-10T00:00:00+02:00",
+          "language": "fi"
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "wakaliwood-news-item",
+      "content_base64": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGl0ZW0+CiAgPHRpdGxlPldha2FsaXdvb2Qg4oCTIFdpbGxpYW0gS2FrdWxlbiBrdW9sZW1hPC90aXRsZT4KICA8ZGVzY3JpcHRpb24+V2hvIEtpbGxlZCBDYXB0YWluIEFsZXg/IC1lbG9rdXZhbiBDYXB0YWluIEFsZXhpbmEgdHVubmV0dHUgbsOkeXR0ZWxpasOkIFdpbGxpYW0gS2FrdWxlIG9uIGt1b2xsdXQuIE5hYndhbmEgdmFodmlzdGkga3VvbGVtYW4gTmV3IFZpc2lvbmlsbGUuPC9kZXNjcmlwdGlvbj4KICA8cHViRGF0ZT5TdW4sIDA2IERlYyAyMDI2IDExOjM3OjAwICswMjAwPC9wdWJEYXRlPgogIDxndWlkIGlzUGVybWFMaW5rPSJmYWxzZSI+MTBiMGE3YTUtNGUwNS00ZGY0LThiYmEtZTNkZTcxODgzMjljPC9ndWlkPgogIDxjb250ZW50OmVuY29kZWQgeG1sbnM6Y29udGVudD0iaHR0cDovL3B1cmwub3JnL3Jzcy8xLjAvbW9kdWxlcy9jb250ZW50LyI+Jmx0O3AmZ3Q7VWdhbmRhbGFpbmVuIG7DpHl0dGVsaWrDpCBXaWxsaWFtIEtha3VsZSwgam9rYSB0dW5uZXR0aWluIENhcHRhaW4gQWxleGluIHJvb2xpc3RhIFdha2FsaXdvb2RpbiBlbG9rdXZhc3NhICZsdDtlbSZndDtXaG8gS2lsbGVkIENhcHRhaW4gQWxleD8mbHQ7L2VtJmd0Oywgb24ga3VvbGx1dC4gV2FrYWxpd29vZGluIHBlcnVzdGFqYSBqYSBlbG9rdXZhbiBvaGphYWphIElzYWFjIEdvZGZyZXkgR2VvZmZyZXkgTmFid2FuYSB2YWh2aXN0aSBrdW9sZW1hbiBOZXcgVmlzaW9uaWxsZS4gV2FrYWxpd29vZGluIHNvc2lhYWxpc2VuIG1lZGlhbiBzdXJ1dmllc3RpIGp1bGthaXN0aWluIDguIG1hcnJhc2t1dXRhIDIwMjY7IE5pbGUgUG9zdCByYXBvcnRvaSBhc2lhc3RhIDkuIG1hcnJhc2t1dGEgamEgTmV3IFZpc2lvbiBqdWxrYWlzaSB2YWh2aXN0YXZhbiBoYWFzdGF0dGVsdW4gMTAuIG1hcnJhc2t1dGEuJmx0Oy9wJmd0OwombHQ7aDImZ3Q7Q2FwdGFpbiBBbGV4aW4gbsOkdXR0ZWxpansDpCBXaWxsaWFtIEtha3VsZSBvbiBrdW9sbHV0Jmx0Oy9oMiZndDsKJmx0O3AmZ3Q7TmV3IFZpc2lvbmluIG11a2FhbiBLYWt1bGUgYXN1aSBCdXNlZ2Fzc2EgamEgcHnDtnJpdHRpIHZpaW1lIGFpa29pbmEgeXJpdHlzdG9pbWludGFhLiBOYWJ3YW5hbiBtdWthYW4gbsOkeXR0ZWxpasOkIHNhaSDDpGtpbGxpc2nDpCwgdm9pbWFr a2FpdGEgcmludGFraXB1amEuIE5hYndhbmEga2VydG9pIG15w7ZzIGt1dWxsZWVuc2EgS2FrdWxlbiBhaWVtbWlzdGEgdmVyZW5wYWluZW9uZ2VsbWlzdGEuIE7DpGl0w6QgdGlldG9qYSBl aSB rdWl0ZW5rYcOkbiBwaWTDpCB0dWxraXRhIHZhaHZpc3RldHVrc2kgbMOk w6RrZXRpZXRlZWxsaXNla3NpIGt1b2xpbnN5eWtzaToga8OkeXRldHTDpHZpc3PDpCBvbGV2YXQgbMOkaHRlZXQgZWl2w6R0IHZhaHZpc3RhIHZpcmFsbGlzdGEga3VvbGluc3l5dMOkIGVpdsOkdGvDpCB0YXJra2FhIGt1b2xpbnDDpGl2w6TDpC4mbHQ7L3AmZ3Q7CiZsdDtwJmd0O0tha3VsZSBoYXVkYXR0aWluIE5ldyBWaXNpb24gbXVrYWFuIG1hYW5hbnRhaW5hIEthdnVtYmFhbiBXYWtp c29uIGFsdWVlbGxlLiBDYXB0YWluIEFsZXhpbiBsaXPDpGtzaSBo w6RuIGVzaWludHnDpCBtdXVuaSBtdWFzc2EgZWxva3V2aXNzYSAmbHQ7ZW0mZ3Q7QmFkIEJsYWNrJmx0Oy9lbSZndDssICZsdDtlbSZndDtFa2lzYWRhYWthIEJhYW5hJmx0Oy9lbSZndDsgamEgJmx0O2VtJmd0O09tdWdlbnlpIE11YnVsYW11Jmx0Oy9lbSZndDsuIE5hYndhbmEga3V2YXNpIGjDpG50w6QgbnVvcnRlbiB0ZWtpasO2aWRlbiBlc2lrdXZha3NpIGphIFdha2FsaWdhbiB5aHRlaXPDtm4gdHVraWpha3NpLiZsdDsvcCZndDsKJmx0O3AmZ3Q7Jmx0O3N0cm9uZyZndDtNaWtzaSB1dXRpbmVuIG9uIG11a2FuYTombHQ7L3N0cm9uZyZndDsga3VvbGVtYSB0YX BhaHR1aSBqYSBzaWl0w6QgdXV0aXNvaXRvaW4gbWFycmFza3V1c3NhLCBlbm5lbiB0w6Rtw6RuIHJhcG9ydGluIHZhcnNpbmFpc3RhIHNldXJhbnRhamFrc29hLiBTaXTDpCBl aSB rdWl0ZW5rYcOkbiBvbGx1dCBhaWVtbWFzc2EgV2FrYWxpd29vZC1yYXBvcnRpc3NhLiBLeXNlIG9uIHNpdGVuIGFpZW1taW4gcmFwb3J0b2ltYXR0b21hc3RhLCBhaWhlZW4ga2FubmFsdGEgbWVya2l0dMOkdsOkc3TDpCB0YXBhaHR1bWFzdGEsIGVpIDUu4oCTNi4gam91bHVrdXV0YSB0YXBhaHR1bmVlc3RhIHV1ZGVzdGEga2VoaXR5a3Nlc3TDpC4mbHQ7L3AmZ3Q7CiZsdDtwJmd0O0zDpGh0ZWV0OiAmbHQ7YSBocmVmPSZxdW90O2h0dHBzOi8v bmlsZXBvc3QuY28udWcvZW50ZXJ0YWlubWVudC8zODU3NDEvd2FrYWxpd29vZC1zdGFyLW9mLXdoby1raWxsZWQtY2FwdGFpbi1hbGV4LWRpZXM_YW1wPTE mcXVvdDsmZ3Q7TmlsZSBQb3N0LCA5LjExLjIwMjYmbHQ7L2EmZ3Q7OyAmbHQ7YSBocmVmPSZxdW90O2h0dHBzOi8vd3d3Lm5ld3Zpc2lvbi5jby51Zy9jYXRlZ29yeS9lbnRlcnRhaW5tZW50L3doby1raWxsZWQtY2FwdGFpbi1hbGV4LWFjdG9yLXdpbGxpYW0ta2FrdWxlLU5WXzI0MzkwOF8xMTIwMjYmcXVvdDsmZ3Q7TmV3IFZpc2lvbiwgMTAuMTEuMjAyNiZsdDsvYSZndDsuJmx0Oy9wJmd0Owo="
+    }
+  ]
+}
