@@ -1,0 +1,9 @@
+{
+  "status": "quarantined",
+  "delivery_id": "c50486cb-f3f4-444c-a350-f39ec91c01b9",
+  "inbox_revision": "c96a8a5bda1e6e7b06d4a5ee4975b206569181bf",
+  "reason": "invalid_delivery_envelope_json",
+  "files": [
+    "delivery.json"
+  ]
+}
